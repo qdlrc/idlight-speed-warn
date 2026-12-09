@@ -23,7 +23,7 @@
 ## 快速开始
 
 ```bash
-git clone https://github.com/liangrencong/idlight-speed-warn.git
+git clone https://github.com/qdlrc/idlight-speed-warn.git
 cd idlight-speed-warn
 ssh root@10.173.189.1 "sh" < tools/probe.sh    # 先探测，三根管子都通再往下
 sh install.sh 10.173.189.1                     # 一键部署（自动备份、不动 hook.sh）
